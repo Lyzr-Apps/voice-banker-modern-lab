@@ -1,0 +1,15 @@
+{
+  "agent_name": "Credit Card Dispute Agent",
+  "agent_id": "698b15d9aeac12eb2f65090a",
+  "test_message": "Hello, I need to dispute a charge on my credit card",
+  "expected_purpose": "Voice agent for credit card dispute intake",
+  "timestamp": "2026-02-10T11:27:13.160795",
+  "is_valid_json": false,
+  "validation_errors": [
+    "Response is not valid JSON: Expecting value: line 1 column 1 (char 0)"
+  ],
+  "actual_response": {
+    "raw_text": "Thank you for calling credit card dispute services. My name is Alex, and I'm here to help you with any disputed transactions on your account. How can I assist you today?"
+  },
+  "raw_response": "Thank you for calling credit card dispute services. My name is Alex, and I'm here to help you with any disputed transactions on your account. How can I assist you today?"
+}

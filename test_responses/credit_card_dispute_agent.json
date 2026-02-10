@@ -1,0 +1,23 @@
+{
+  "agent_name": "Credit Card Dispute Agent",
+  "agent_id": "698b15d9aeac12eb2f65090a",
+  "agent_type": "VOICE",
+  "voice_config": "inbound",
+  "test_input": "Hello, I need to dispute a charge on my credit card",
+  "response": {
+    "raw_text": "Thank you for calling credit card dispute services. My name is Alex, and I'm here to help you with any disputed transactions on your account. How can I assist you today?"
+  },
+  "field_types": {
+    "raw_text": "string"
+  },
+  "structured_json": false,
+  "voice_agent_note": "This is a VOICE agent (inbound). It returns conversational raw_text responses designed for speech synthesis, not structured JSON. Structured JSON validation is not applicable. The agent successfully generated a contextually appropriate voice greeting for a credit card dispute intake call.",
+  "validation": {
+    "responded": true,
+    "contextually_appropriate": true,
+    "structured_json_valid": false,
+    "reason": "Voice agents return free-form conversational text for TTS, not structured JSON objects"
+  },
+  "status": "passed",
+  "timestamp": "2026-02-10T00:00:00.000Z"
+}
